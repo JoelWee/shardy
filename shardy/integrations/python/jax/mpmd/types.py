@@ -23,7 +23,7 @@ from typing import Any
 import jax
 import jaxtyping
 
-from shardy.integrations.python.jax.mpmd import partitioning_options as part_options
+from . import partitioning_options as part_options
 
 
 PyTree = jaxtyping.PyTree

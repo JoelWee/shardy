@@ -40,7 +40,7 @@ from jax.interpreters import mlir as jax_mlir
 from jax.interpreters import partial_eval as pe
 import jaxtyping
 
-from shardy.integrations.python.jax.mpmd import utils
+from . import utils
 
 
 ir = jax_mlir.ir

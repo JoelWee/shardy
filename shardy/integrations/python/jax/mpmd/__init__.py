@@ -15,31 +15,31 @@
 """Shardy MPMD JAX API."""
 
 
-from shardy.integrations.python.jax.mpmd.jit import jit
-from shardy.integrations.python.jax.mpmd.jit import MpmdWrapped
-from shardy.integrations.python.jax.mpmd.ops import broadcast
-from shardy.integrations.python.jax.mpmd.ops import call
-from shardy.integrations.python.jax.mpmd.ops import enumerated_for
-from shardy.integrations.python.jax.mpmd.ops import fori_loop
-from shardy.integrations.python.jax.mpmd.ops import named_computation
-from shardy.integrations.python.jax.mpmd.ops import named_tensor
-from shardy.integrations.python.jax.mpmd.ops import reduce
-from shardy.integrations.python.jax.mpmd.stages import MpmdCompiled as Compiled
-from shardy.integrations.python.jax.mpmd.stages import MpmdExecutable as Executable
-from shardy.integrations.python.jax.mpmd.stages import MpmdJitShardingInfo
-from shardy.integrations.python.jax.mpmd.stages import MpmdLowered as Lowered
-from shardy.integrations.python.jax.mpmd.types import FragmentInfo
-from shardy.integrations.python.jax.mpmd.types import FragmentMergeRule
-from shardy.integrations.python.jax.mpmd.types import FragmentMergeRules
-from shardy.integrations.python.jax.mpmd.types import FragmentOrigin
-from shardy.integrations.python.jax.mpmd.types import FunctionIOMeshAssignment
-from shardy.integrations.python.jax.mpmd.types import make_config
-from shardy.integrations.python.jax.mpmd.types import mesh_names
-from shardy.integrations.python.jax.mpmd.types import MpmdConfig as Config
-from shardy.integrations.python.jax.mpmd.types import NameToMeshAssignment
-from shardy.integrations.python.jax.mpmd.types import PartitioningOptions
-from shardy.integrations.python.jax.mpmd.types import Topology
-from shardy.integrations.python.jax.mpmd.utils import FunctionNamedShardings
+from .jit import jit
+from .jit import MpmdWrapped
+from .ops import broadcast
+from .ops import call
+from .ops import enumerated_for
+from .ops import fori_loop
+from .ops import named_computation
+from .ops import named_tensor
+from .ops import reduce
+from .stages import MpmdCompiled as Compiled
+from .stages import MpmdExecutable as Executable
+from .stages import MpmdJitShardingInfo
+from .stages import MpmdLowered as Lowered
+from .types import FragmentInfo
+from .types import FragmentMergeRule
+from .types import FragmentMergeRules
+from .types import FragmentOrigin
+from .types import FunctionIOMeshAssignment
+from .types import make_config
+from .types import mesh_names
+from .types import MpmdConfig as Config
+from .types import NameToMeshAssignment
+from .types import PartitioningOptions
+from .types import Topology
+from .utils import FunctionNamedShardings
 
 
 __all__ = (

@@ -28,12 +28,12 @@ from jax._src.interpreters import pxla
 from jax.experimental import layout
 import jax.extend.backend as jax_backend
 from jax.interpreters import mlir as jax_mlir
-from jax.jaxlib import _sdy_mpmd as jaxlib_mpmd
+from jaxlib import _sdy_mpmd as jaxlib_mpmd
 import jaxtyping
 import numpy as np
 
-from shardy.integrations.python.jax.mpmd import types as mpmd_types
-from shardy.integrations.python.jax.mpmd import utils
+from . import types as mpmd_types
+from . import utils
 
 PyTree = jaxtyping.PyTree
 FunctionNamedShardings = utils.FunctionNamedShardings

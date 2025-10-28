@@ -23,15 +23,15 @@ from absl import logging
 import jax
 from jax.experimental import layout as jax_layout
 from jax.interpreters import mlir
-from jax.jaxlib import _sdy_mpmd as jaxlib_mpmd
+from jaxlib import _sdy_mpmd as jaxlib_mpmd
 import jaxtyping
 import numpy as np
 import typing_extensions
 
-from shardy.integrations.python.jax.mpmd import ops
-from shardy.integrations.python.jax.mpmd import stages
-from shardy.integrations.python.jax.mpmd import types
-from shardy.integrations.python.jax.mpmd import utils
+from . import ops
+from . import stages
+from . import types
+from . import utils
 
 PyTree = jaxtyping.PyTree
 
